@@ -1,0 +1,43 @@
+{
+  "split_sizes": [
+    4264,
+    1373,
+    1406
+  ],
+  "validation_auc": {
+    "2": 0.780783917651291,
+    "4": 0.8079152715902488,
+    "6": 0.8263621018843907,
+    "8": 0.7869476189158527,
+    "10": 0.7426934890284733
+  },
+  "max_depth": 6,
+  "test_auc": 0.832529387480173,
+  "precision": 0.6048109965635738,
+  "recall": 0.5057471264367817,
+  "tn": 943,
+  "fp": 115,
+  "fn": 172,
+  "tp": 176,
+  "importance": {
+    "gender": 0.0,
+    "SeniorCitizen": 0.0,
+    "Partner": 0.0,
+    "Dependents": 0.0043718149049260585,
+    "PhoneService": 0.009065282746623092,
+    "MultipleLines": 0.004571573527786854,
+    "InternetService": 0.15861895531046494,
+    "OnlineSecurity": 0.029384709852855486,
+    "OnlineBackup": 0.006636011695201783,
+    "DeviceProtection": 0.0019286262461166686,
+    "TechSupport": 0.01417907305414813,
+    "StreamingTV": 0.0,
+    "StreamingMovies": 0.0,
+    "Contract": 0.4899457293392189,
+    "PaperlessBilling": 0.010265048292250995,
+    "PaymentMethod": 0.02943182826233379,
+    "tenure": 0.16911693496078015,
+    "MonthlyCharges": 0.038059173843750925,
+    "TotalCharges": 0.03442523796354224
+  }
+}
